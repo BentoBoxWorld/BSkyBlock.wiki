@@ -16,16 +16,6 @@
 <td align='left' nowrap=nowrap></td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap><b>/bsbadmin biomes</b></td>
-<td align='left' nowrap=nowrap>Main biome addon admin command. Opens Admin GUI for players</td>
-<td align='left' nowrap=nowrap></td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap><b>/bsbadmin challenges</b></td>
-<td align='left' nowrap=nowrap>Access /bsbadmin challenges admin commands</td>
-<td align='left' nowrap=nowrap>bskyblock.admin.challenges</td>
-</tr>
-<tr>
 <td align='left' nowrap=nowrap><b>/bsbadmin deaths</b></td>
 <td align='left' nowrap=nowrap>edit deaths of players</td>
 <td align='left' nowrap=nowrap></td>
@@ -55,11 +45,6 @@
 <td align='left' nowrap=nowrap><b>/bsbadmin kick <team player></b></td>
 <td align='left' nowrap=nowrap>kick a player from a team</td>
 <td align='left' nowrap=nowrap>bskyblock.mod.bypassexpel</td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap><b>/bsbadmin level <player></b></td>
-<td align='left' nowrap=nowrap>calculate the island level for player</td>
-<td align='left' nowrap=nowrap></td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/bsbadmin range</b></td>
@@ -137,11 +122,6 @@
 <td align='left' nowrap=nowrap>bskyblock.admin.setspawn</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap><b>/bsbadmin top</b></td>
-<td align='left' nowrap=nowrap>show the top ten list</td>
-<td align='left' nowrap=nowrap></td>
-</tr>
-<tr>
 <td align='left' nowrap=nowrap><b>/bsbadmin tp <player></b></td>
 <td align='left' nowrap=nowrap>teleport to a player's island</td>
 <td align='left' nowrap=nowrap>bskyblock.mod.tp</td>
@@ -201,16 +181,6 @@
 <td align='left' nowrap=nowrap>bskyblock.island.ban</td>
 </tr>
 <tr>
-<td align='left' nowrap=nowrap><b>/island biomes</b></td>
-<td align='left' nowrap=nowrap>Main biome addon command that opens biome change GUI</td>
-<td align='left' nowrap=nowrap></td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap><b>/island challenges [Level]</b></td>
-<td align='left' nowrap=nowrap>Let the player use /island challenges command</td>
-<td align='left' nowrap=nowrap>bskyblock.challenges</td>
-</tr>
-<tr>
 <td align='left' nowrap=nowrap><b>/island create</b></td>
 <td align='left' nowrap=nowrap>create an island</td>
 <td align='left' nowrap=nowrap>bskyblock.island.create</td>
@@ -229,11 +199,6 @@
 <td align='left' nowrap=nowrap><b>/island language</b></td>
 <td align='left' nowrap=nowrap>select language</td>
 <td align='left' nowrap=nowrap>bskyblock.island.language</td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap><b>/island level [player]</b></td>
-<td align='left' nowrap=nowrap>calculate your island level or show the level of [player]</td>
-<td align='left' nowrap=nowrap></td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/island reset</b></td>
@@ -324,11 +289,6 @@
 <td align='left' nowrap=nowrap><b>/island team trust <player></b></td>
 <td align='left' nowrap=nowrap>give a player trusted rank on your island</td>
 <td align='left' nowrap=nowrap>bskyblock.island.team.trust</td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap><b>/island top</b></td>
-<td align='left' nowrap=nowrap>show the Top Ten</td>
-<td align='left' nowrap=nowrap></td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/island team uncoop <player></b></td>
