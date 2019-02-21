@@ -213,6 +213,6 @@
 <tr>
 <td align='left' nowrap=nowrap>bskyblock.settings.*</td>
 <td align='left' nowrap=nowrap>true</td>
-<td align='left' nowrap=nowrap>Allow use of settings on island</td>
+<td align='left' nowrap=nowrap>Allow use of settings on island. Negating this permission or setting to false, would also block all <b>/is <command></b> and <b>/is <subcommand></b>.</td>
 </tr>
 </table>
