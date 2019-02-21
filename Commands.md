@@ -16,6 +16,16 @@
 <td align='left' nowrap=nowrap></td>
 </tr>
 <tr>
+<td align='left' nowrap=nowrap><b>/bsbadmin biomes</b></td>
+<td align='left' nowrap=nowrap>Main biome addon admin command. Opens Admin GUI for players</td>
+<td align='left' nowrap=nowrap></td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/bsbadmin challenges</b></td>
+<td align='left' nowrap=nowrap>Access /bsbadmin challenges admin commands</td>
+<td align='left' nowrap=nowrap>bskyblock.admin.challenges</td>
+</tr>
+<tr>
 <td align='left' nowrap=nowrap><b>/bsbadmin deaths</b></td>
 <td align='left' nowrap=nowrap>edit deaths of players</td>
 <td align='left' nowrap=nowrap></td>
@@ -45,6 +55,11 @@
 <td align='left' nowrap=nowrap><b>/bsbadmin kick <team player></b></td>
 <td align='left' nowrap=nowrap>kick a player from a team</td>
 <td align='left' nowrap=nowrap>bskyblock.mod.bypassexpel</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/bsbadmin level <player></b></td>
+<td align='left' nowrap=nowrap>calculate the island level for player</td>
+<td align='left' nowrap=nowrap></td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/bsbadmin range</b></td>
@@ -122,6 +137,11 @@
 <td align='left' nowrap=nowrap>bskyblock.admin.setspawn</td>
 </tr>
 <tr>
+<td align='left' nowrap=nowrap><b>/bsbadmin top</b></td>
+<td align='left' nowrap=nowrap>show the top ten list</td>
+<td align='left' nowrap=nowrap></td>
+</tr>
+<tr>
 <td align='left' nowrap=nowrap><b>/bsbadmin tp <player></b></td>
 <td align='left' nowrap=nowrap>teleport to a player's island</td>
 <td align='left' nowrap=nowrap>bskyblock.mod.tp</td>
@@ -181,6 +201,16 @@
 <td align='left' nowrap=nowrap>bskyblock.island.ban</td>
 </tr>
 <tr>
+<td align='left' nowrap=nowrap><b>/island biomes</b></td>
+<td align='left' nowrap=nowrap>Main biome addon command that opens biome change GUI</td>
+<td align='left' nowrap=nowrap></td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/island challenges [Level]</b></td>
+<td align='left' nowrap=nowrap>Let the player use /island challenges command</td>
+<td align='left' nowrap=nowrap>bskyblock.challenges</td>
+</tr>
+<tr>
 <td align='left' nowrap=nowrap><b>/island create</b></td>
 <td align='left' nowrap=nowrap>create an island</td>
 <td align='left' nowrap=nowrap>bskyblock.island.create</td>
@@ -199,6 +229,11 @@
 <td align='left' nowrap=nowrap><b>/island language</b></td>
 <td align='left' nowrap=nowrap>select language</td>
 <td align='left' nowrap=nowrap>bskyblock.island.language</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap><b>/island level [player]</b></td>
+<td align='left' nowrap=nowrap>calculate your island level or show the level of [player]</td>
+<td align='left' nowrap=nowrap></td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap><b>/island reset</b></td>
@@ -291,6 +326,11 @@
 <td align='left' nowrap=nowrap>bskyblock.island.team.trust</td>
 </tr>
 <tr>
+<td align='left' nowrap=nowrap><b>/island top</b></td>
+<td align='left' nowrap=nowrap>show the Top Ten</td>
+<td align='left' nowrap=nowrap></td>
+</tr>
+<tr>
 <td align='left' nowrap=nowrap><b>/island team uncoop <player></b></td>
 <td align='left' nowrap=nowrap>remove a coop rank from player</td>
 <td align='left' nowrap=nowrap>bskyblock.island.team.coop</td>
@@ -309,5 +349,27 @@
 <td align='left' nowrap=nowrap><b>/island warps</b></td>
 <td align='left' nowrap=nowrap>open the warps panel</td>
 <td align='left' nowrap=nowrap></td>
+</tr>
+</table>
+<BR>
+<h3>Island Settings (/is settings)</h3>
+There are currently 59 Protection Settings, 6 General Settings and 17 BSkyBlock Island Settings that can be applied to the BSkyBlock Island.  Each of which ENABLE or DISABLE access to one or more types of players: Visitor, Coop, Trusted, Member, Sub-Owner and Owners for that island.  The below images provides the icons associated with each type and can be set by clicking once or more times to acquire the settings you desired for one or all player types.
+<img src="aaa.png">
+<table width='100%' align='center'>
+<tr>
+<td align='left' nowrap=nowrap valign='top'><b>Settings</b></td>
+<td align='left'><b>Flags to enable or disable</b></td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap valign='top'>Protection Settings</td>
+<td align='left'>Animal riding, Anvils, Armor stands, Beacons, Beds, Break blocks, Breed animals, Brewing stands, Buckets, Buttons, Chorus fruits, Collect lava, Collect water, Egg throwing, Enchanting Table, End Portal, EnderPearls, Experience pickup, Fire, Fire extinguish, Fish scooping, Frost walker, Furnace, Gates, Hurt animals, Hurt monsters, Hurt villagers, Item drop, Item pickup, Jukebox use, Leash use, Lever use, Lock island, Milking, Mount inventory, Name tags, Nether Portal, Note block, Place blocks, Pressure Plates, Redstone items, Shearing, Spawn eggs, Next Page (sign), TNT damage, Trample crops, Trap doors, Turtle Eggs, Use doors, Villager trading, Workbenches, Use containers, Use dispensers, Use droppers, Use hoppers, Use Item Frames, Throw Potions, Previous Page (sign)</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap valign='top'>General Settings</td>
+<td align='left'>Animal spawning, End PVP, Fire spread, Monster spawning, Nether PVP, Overworld PVP</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap valign='top'>BSkyBlock Settings</td>
+<td align='left'>Chest damage, Clean Super Flat, Coarse dirt tilling, Creeper damage, Creeper griefing, Ender Chests, Enderman griefing, Enter/Exit messages, Island respawn, Offline Redstone, Piston Push, Remove monsters, Obsidian Scooping, Feather Fall Teleporting, Command Ranks, Invincible Visitors, Limit mobs to island</td>
 </tr>
 </table>
