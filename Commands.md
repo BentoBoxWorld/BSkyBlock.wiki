@@ -354,12 +354,7 @@
 <BR>
 <h3>Island Settings (/is settings)</h3>
 There are currently 59 Protection Settings, 6 General Settings and 17 BSkyBlock Island Settings that can be applied to the BSkyBlock Island.  Each of which ENABLE or DISABLE access to one or more types of players: Visitor, Coop, Trusted, Member, Sub-Owner and Owners for that island.  The below images provides the icons associated with each type and can be set by clicking once or more times to acquire the settings you desired for one or all player types.
-<BR>
-![image](https://user-images.githubusercontent.com/10309346/53184145-86a2e880-35ca-11e9-8ade-e800435e25d3.png)
-![image](https://user-images.githubusercontent.com/10309346/53184179-97535e80-35ca-11e9-8571-4c7864a7ccc2.png)
-![image](https://user-images.githubusercontent.com/10309346/53184206-a3d7b700-35ca-11e9-9475-49f782b7d625.png)
-![image](https://user-images.githubusercontent.com/10309346/53184230-acc88880-35ca-11e9-8e51-7618c04d5bbe.png)
-<BR>
+
 <table width='100%' align='center'>
 <tr>
 <td align='left' nowrap=nowrap valign='top'><b>Settings</b></td>
