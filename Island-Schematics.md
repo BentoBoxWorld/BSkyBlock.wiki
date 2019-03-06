@@ -4,12 +4,11 @@ Tastybento: "Create an island schem. I recommend you start with the default one.
 Create corresponding nether and end world schems if they need to exist. They should be named nether-name and end-name where name is the name of the over-world island. For example: donor, nether-donor, end-donor."
 
 ## Step by step processes
-1. Create an island
-2. [spawn_here] sign
-3. Set schematic positions using: /bsb schem pos1/pos2
-4. Copy schematic using: /bsb schem copy
-5. Save schematic using: /bsb schem save (name). If you are saving a end or nether island, it should be nether-(name) or end-(name).
-6. Give players permissions to your island: bskyblock.island.create.(name). Example: bskyblock.island.create.donor
+1. Create an island. Include a bedrock block at the bottom center of your island and a [spawn_here] sign.
+2. Set schematic positions using: /bsb schem pos1/pos2
+3. Copy schematic using: /bsb schem copy
+4. Save schematic using: /bsb schem save (name). If you are saving a end or nether island, it should be nether-(name) or end-(name).
+5. Give players permissions to your island: bskyblock.island.create.(name). Example: bskyblock.island.create.donor
 
 ### Optional
 1. Add a sign saying: Welcome to Skyblock [name]!
