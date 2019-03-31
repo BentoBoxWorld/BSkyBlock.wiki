@@ -66,6 +66,11 @@
 <td align='left' nowrap=nowrap>Resets all the islands to default protection settings</td>
 </tr>
 <tr>
+<td align='left' nowrap=nowrap>bskyblock.admin.tp</td>
+<td align='left' nowrap=nowrap>op</td>
+<td align='left' nowrap=nowrap>Allows teleport to an island</td>
+</tr>
+<tr>
 <td align='left' nowrap=nowrap>bskyblock.admin.unregister</td>
 <td align='left' nowrap=nowrap>op</td>
 <td align='left' nowrap=nowrap>Removes a player from an island without deleting the island blocks</td>
@@ -204,6 +209,11 @@
 <td align='left' nowrap=nowrap>bskyblock.island.team.coop</td>
 <td align='left' nowrap=nowrap>true</td>
 <td align='left' nowrap=nowrap>Let a player use team coop commands</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>bskyblock.island.team.promote</td>
+<td align='left' nowrap=nowrap>true</td>
+<td align='left' nowrap=nowrap>Let a player use team promote commands</td>
 </tr>
 <tr>
 <td align='left' nowrap=nowrap>bskyblock.island.team.trust</td>
