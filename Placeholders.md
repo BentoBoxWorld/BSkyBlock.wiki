@@ -1,4 +1,4 @@
-<h3>If you want to use the placeholders in third party software like FeatherBoard you need to give them the <code>placeholderapi_</code> prefix! For example: <code>{placeholderapi_bentobox_bskyblock-island-owner}</code></h3>
+**If you want to use the placeholders in third party software like FeatherBoard you need to give them the <code>placeholderapi_</code> prefix! For example: <code>{placeholderapi_bentobox_bskyblock-island-owner}</code>**
 <h3><b>BentoBox</b> PlaceHolders</h3><br>
 <table align='center'>
 <tr>
