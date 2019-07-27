@@ -225,4 +225,19 @@
 <td align='left' nowrap=nowrap>true</td>
 <td align='left' nowrap=nowrap>Allow use of settings on island. Negating this permission or setting to false, would also block all <b>/is command</b> and <b>/is subcommand</b>.</td>
 </tr>
+<tr>
+<td align='left' nowrap=nowrap>bskyblock.team.maxsize.[NUMBER]</td>
+<td align='left' nowrap=nowrap>false</td>
+<td align='left' nowrap=nowrap>Let a player to get larger team size than default value.</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>bskyblock.island.maxhomes.[NUMBER]</td>
+<td align='left' nowrap=nowrap>false</td>
+<td align='left' nowrap=nowrap>Let a player to get more homes than default value.</td>
+</tr>
+<tr>
+<td align='left' nowrap=nowrap>bskyblock.island.range.[NUMBER]</td>
+<td align='left' nowrap=nowrap>false</td>
+<td align='left' nowrap=nowrap>Let a player to get larger protection range than default value.</td>
+</tr>
 </table>
