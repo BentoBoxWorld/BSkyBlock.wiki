@@ -1,4 +1,4 @@
-**If you want to use the placeholders in third party software like FeatherBoard you need to give them the <code>placeholderapi_</code> prefix! For example: `{placeholderapi_bentobox_bskyblock-island-owner}`**
+**If you want to use the placeholders in third party software like FeatherBoard you need to give them the <code>placeholderapi_</code> prefix! For example: `{placeholderapi_bskyblock_island_name}`**
 
 You can find detailed information about [Placeholders on BentoBox's Wiki](https://github.com/BentoBoxWorld/BentoBox/wiki/Placeholders).
 
