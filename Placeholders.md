@@ -51,25 +51,13 @@ Those are provided by default by BentoBox.
 
 # Addon placeholders
 
-<table align='center'>
-<tr>
-<td align='left'><b>Addon</b></td>
-<td align='left'><b>Placeholder</b></td>
-<td align='left'><b>Description</b></td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap>Level Addon</td>
-<td align='left' nowrap=nowrap>Level_bskyblock-island-level</td>
-<td align='left' nowrap=nowrap>Returns level of players island.</td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap>Level Addon</td>
-<td align='left' nowrap=nowrap>Level_bskyblock-island-level-top-value-x</td>
-<td align='left'>Returns X places (from 1-10) island level.<br>X should be replaced from 1 till 10.</td>
-</tr>
-<tr>
-<td align='left' nowrap=nowrap>Level Addon</td>
-<td align='left' nowrap=nowrap>Level_bskyblock-island-level-top-name-x</td>
-<td align='left'>Returns X places (from 1-10) player name.<br>X should be replaced from 1 till 10./td>
-</tr>
-</table>
+## [Level](https://github.com/BentoBoxWorld/Level/wiki/Placeholders)
+
+| Placeholder | Description | Level Version |
+|--------------------------------------------|---------------------------------------------------|--------|
+| `%Level_bskyblock_island_level%` | Island level of the player's island | 1.9.0 |
+| `%Level_bskyblock_visited_island_level%` | Island level of the island the player is standing on | 1.9.0 |
+| `%Level_bskyblock_top_value_#RANK#%` | Island level of the `#RANK#`-th island in the Top 10 | 1.9.0 |
+| `%Level_bskyblock_top_name_#RANK#%` | Island owner's name of the `#RANK#`-th island in the Top 10 | 1.9.0 |
+
+*Note*: `#RANK#` is a number between 1 and 10.
