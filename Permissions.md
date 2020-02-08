@@ -81,6 +81,11 @@
 <td align='left' nowrap=nowrap>Allow moderator to bypass cooldowns</td>
 </tr>
 <tr>
+<td align='left' nowrap=nowrap>bskyblock.mod.bypassdelays</td>
+<td align='left' nowrap=nowrap>op</td>
+<td align='left' nowrap=nowrap>Allow moderator to bypass delays</td>
+</tr>
+<tr>
 <td align='left' nowrap=nowrap>bskyblock.mod.bypassexpel</td>
 <td align='left' nowrap=nowrap>op</td>
 <td align='left' nowrap=nowrap>Allow moderator to bypass island expulsion</td>
